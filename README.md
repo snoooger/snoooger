@@ -14,7 +14,7 @@
 I'm **Zaidan Jibran Azhar**, a fullstack developer and AI automation engineer from Tangerang, Indonesia. I build products end to end on my own: API, backend, frontend, AI agents, payments and deployment.
 
 - Building internal products at **Kerja Web3** since May 2026
-- Earlier: frontend intern at **Kementerian Pekerjaan Umum**, data analyst intern at **PT PLN (Persero)**
+- Earlier: programming teacher at **Timedoor Academy**, frontend intern at **Kementerian Pekerjaan Umum**, data analyst intern at **PT PLN (Persero)**
 - B.Eng. in Informatics, **Institut Teknologi PLN**, cum laude (2026), with a foundation in cybersecurity
 
 ## Shipped in 2026
@@ -26,7 +26,7 @@ I'm **Zaidan Jibran Azhar**, a fullstack developer and AI automation engineer fr
 ### [PromptedSite](https://promptedsite.com)
 <sub>MARKETPLACE · SOLO BUILD</sub>
 
-A marketplace of 400+ prompts that turn into animated websites in AI coding tools. Built and run alone, from the 3D landing page to checkout: **413 users, 26 paying**.
+A marketplace of prompts that turn into animated websites in AI coding tools, built and run alone from the 3D landing page to checkout.
 
 </td>
 <td width="50%" valign="top">
@@ -52,7 +52,7 @@ Learns a business from its domain, finds and ranks leads, writes to them by emai
 ### FarmAgent
 <sub>DESKTOP APP · ANDROID AUTOMATION</sub>
 
-Runs **29 real Android phones** that post, warm up and grow social accounts on six platforms, fed by an API that routes each post to the right phone.
+Runs a fleet of real Android phones that post, warm up and grow social accounts across platforms, fed by an API that routes each post to the right phone.
 
 </td>
 </tr>
@@ -79,7 +79,7 @@ Tracks trending topics on TikTok and X around the clock, cleans them into plain 
 ### Before that
 
 - **[Insight Hub](https://github.com/snoooger/InsightHub)**: API data catalog for the Ministry of Public Works, with user and admin dashboards, real-time data and role-based access (Next.js, Supabase, Tailwind CSS).
-- **Electricity anomaly detection** at PLN: a Python and Pandas pipeline that flagged **4,422** possible illegal connections, 1,054 overvoltage and 357 voltage-drop cases for field teams.
+- **Electricity anomaly detection** at PLN: a Python and Pandas pipeline that flags possible illegal connections, overvoltage and voltage-drop cases for field teams.
 
 ## Toolkit
 
