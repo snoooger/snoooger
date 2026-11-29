@@ -6,9 +6,9 @@
 </a>
 
 <p align="center">
-  <a href="https://zaidanjibran.site"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-zaidanjibran.site-c2552f?style=flat-square&labelColor=1e1b18"></a>
-  <a href="https://linkedin.com/in/zaidanjibranazhar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-zaidanjibranazhar-c2552f?style=flat-square&labelColor=1e1b18"></a>
-  <a href="mailto:zaidanjibranazhar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-zaidanjibranazhar%40gmail.com-c2552f?style=flat-square&labelColor=1e1b18"></a>
+  <a href="https://zaidanjibran.site"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-zaidanjibran.site-3a3a3c?style=flat-square&labelColor=1d1d1f"></a>
+  <a href="https://linkedin.com/in/zaidanjibranazhar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-zaidanjibranazhar-3a3a3c?style=flat-square&labelColor=1d1d1f"></a>
+  <a href="mailto:zaidanjibranazhar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-zaidanjibranazhar%40gmail.com-3a3a3c?style=flat-square&labelColor=1d1d1f"></a>
 </p>
 
 I'm **Zaidan Jibran Azhar**, a fullstack developer and AI automation engineer from Tangerang, Indonesia. I build products end to end on my own: API, backend, frontend, AI agents, payments and deployment.
